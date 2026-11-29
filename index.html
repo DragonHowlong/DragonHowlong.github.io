@@ -1,98 +1,124 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>滅海襲 · Dragon·W·howlong</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:#f6f5f2;color:#222;line-height:1.7;min-height:100vh;display:flex;justify-content:center;padding:40px 20px 56px}
-main{max-width:640px;width:100%}
-.topnav{display:flex;justify-content:flex-end;gap:18px;margin-bottom:24px;font-size:14px}
-.topnav a{color:#666;text-decoration:none;letter-spacing:1px;min-height:44px;display:inline-flex;align-items:center}
-.topnav a:hover{color:#222}
-header{text-align:center;margin-bottom:36px}
-.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 18px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-h1{font-size:32px;letter-spacing:4px;font-weight:700}
-.en{color:#777;font-size:15px;letter-spacing:1px;margin-top:4px}
-h2{font-size:16px;color:#555;font-weight:600;letter-spacing:2px;margin:0 0 16px;text-align:center}
-.section{margin-bottom:36px}
-.play-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.slot{border-radius:16px;padding:22px 18px;text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:188px;justify-content:center;transition:transform .2s,box-shadow .2s;background:#fff;border:1px solid #e4e0d8;box-shadow:0 1px 3px rgba(0,0,0,.05)}
-.slot:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
-.slot .thumb,.slot .icon-box{width:72px;height:72px;border-radius:16px;margin-bottom:12px;display:flex;align-items:center;justify-content:center}
-.slot .thumb{object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-.slot .icon-box{background:#f3f1ec;font-size:28px}
-.slot h3{font-size:20px;letter-spacing:2px;color:#222;margin-bottom:6px;font-weight:650}
-.slot .sub{font-size:13px;color:#888;letter-spacing:.5px;margin-bottom:14px;min-height:1.2em}
-.slot .cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:1px;width:100%;max-width:220px}
-.slot-live{border-color:#b9dce8;background:linear-gradient(145deg,#e8f6fb 0%,#d9f0e8 55%,#eef8f4 100%)}
-.slot-live .cta{background:#4BA3C7;color:#fff}
-.slot-more{cursor:default}
-.slot-more:hover{transform:none;box-shadow:0 1px 3px rgba(0,0,0,.05)}
-.slot-more .cta{background:#eceae4;color:#aaa;cursor:not-allowed;pointer-events:none}
-.play-grid{align-items:stretch}.play-grid .slot{height:100%}
-.about-entry{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e4e0d8;border-radius:16px;padding:22px 20px;box-shadow:0 1px 3px rgba(0,0,0,.05);transition:transform .2s,box-shadow .2s}
-.about-entry:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
-.about-entry p{color:#666;font-size:14px;margin-top:6px}
-.about-entry .go{display:inline-flex;margin-top:14px;min-height:44px;align-items:center;color:#2a6f8f;font-weight:600;letter-spacing:1px}
-.copy-slot:empty{display:none}
-.tagline{color:#888;font-size:14px;margin-top:8px;text-align:center}
-.slot-tree{border-color:#ecd9b0;background:linear-gradient(145deg,#fff6e3 0%,#fbe9cf 55%,#fff8ec 100%)}.slot-tree .cta{background:#c98a2b;color:#fff}.play-grid .slot-more{grid-column:1/-1;min-height:auto}
-.play-lead{text-align:center;color:#777;font-size:14px;margin:-8px 0 14px}
-@media (max-width:430px){body{padding:24px 16px 40px}.play-grid{gap:10px}.slot{padding:18px 12px;min-height:176px}.slot h3{font-size:18px}}
-footer{text-align:center;color:#aaa;font-size:13px;margin-top:28px}
-footer a{color:#999;text-decoration:none}
-footer a:hover{color:#666}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>滅海襲 · Dragon·W·howlong</title>
+  <meta name="description" content="做了些好玩的小东西，点开就能玩。对话还没接入，不会真正回答。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#f6f5f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="滅海襲 · Dragon·W·howlong">
+  <meta property="og:description" content="做了些好玩的小东西，点开就能玩。对话还没接入，不会真正回答。">
+  <meta property="og:url" content="https://dragonhowlong.github.io/">
+  <meta property="og:image" content="https://dragonhowlong.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="滅海襲 · Dragon·W·howlong">
+  <meta name="twitter:description" content="做了些好玩的小东西，点开就能玩。对话还没接入，不会真正回答。">
+  <meta name="twitter:image" content="https://dragonhowlong.github.io/og-image.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-<nav class="topnav" aria-label="站点导航">
-  <a href="https://dragonhowlong.github.io/zhiji/">测试题</a>
-  <a href="about.html">关于我</a>
-</nav>
-<header>
-  <img class="avatar" src="avatar.jpg" alt="滅海襲">
-  <h1>滅海襲</h1>
-  <div class="en">Dragon·W·howlong</div>
-  <p class="tagline">做了些好玩的小东西，点开就能玩。</p>
-</header>
-<section class="section" id="play">
-  <h2>要不玩些什么？</h2>
-  <div class="play-grid">
-    <a class="slot slot-live" href="https://dragonhowlong.github.io/zhiji/">
-      <img class="thumb" src="memes/m08.jpg" alt="测试题" onerror="this.style.display='none'">
-      <h3>测试题</h3>
-      <div class="sub">和朋友一起测默契</div>
-      <span class="cta">立即开玩</span>
-    </a>
-    <a class="slot slot-live slot-tree" href="https://dragonhowlong.github.io/moqishu/">
-      <div class="icon-box" aria-hidden="true">🎄</div>
-      <h3>默契树</h3>
-      <div class="sub">挂上你的“好朋友”</div>
-      <span class="cta">去挂一颗</span>
-    </a>
-    <div class="slot slot-more" aria-disabled="true">
-      <div class="icon-box" aria-hidden="true">🔒</div>
-      <h3>更多</h3>
-      <div class="sub">新玩意儿在做了</div>
-      <span class="cta" aria-disabled="true">即将上线</span>
+  <header class="site-header">
+    <div class="header-left">
+      <button type="button" class="wordmark" id="btn-home" aria-label="回到开头">滅海襲</button>
+      <button type="button" class="btn-new-chat" id="btn-new-chat" hidden>新对话</button>
     </div>
-  </div>
-</section>
-<section class="section" id="about">
-  <h2>关于我</h2>
-  <a class="about-entry" href="about.html">
-    <strong style="font-size:18px;letter-spacing:1px">认识一下</strong>
-    <p>兴趣、一点介绍，还有怎么找到我</p>
-    <span class="go">进入关于我 →</span>
-  </a>
-</section>
-<footer>
-  <a href="about.html">关于我</a>
-  <div style="margin-top:10px">© 2026 滅海襲</div>
-</footer>
-</main>
+    <nav class="header-nav" aria-label="现有页面">
+      <a href="/zhiji/">测试题</a>
+      <a href="/moqishu/">默契树</a>
+      <a href="about.html">关于我</a>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <section class="hero" id="hero">
+      <img class="avatar" src="avatar.jpg" alt="滅海襲" width="88" height="88">
+      <h1>滅海襲</h1>
+      <p class="en">Dragon·W·howlong</p>
+      <p class="tagline">做了些好玩的小东西，点开就能玩。</p>
+    </section>
+
+    <section class="transcript" id="transcript" hidden aria-live="polite"></section>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="sr-only" for="prompt">想问点什么</label>
+      <textarea id="prompt" rows="1" placeholder="想问点什么，写在这儿…" maxlength="2000"></textarea>
+      <button type="submit" class="btn-send" id="btn-send" disabled aria-label="发送">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path fill="currentColor" d="M12 4.2a1 1 0 0 1 .7.28l6 5.6a1 1 0 1 1-1.4 1.44L13 7.62V19a1 1 0 1 1-2 0V7.62L6.7 11.52a1 1 0 1 1-1.4-1.44l6-5.6a1 1 0 0 1 .7-.28Z"/>
+        </svg>
+      </button>
+    </form>
+    <p class="composer-note" id="composer-note">对话还没接入，不会真正回答。</p>
+
+    <div class="chips" id="chips">
+      <button type="button" data-fill="这是什么网站？">这是什么网站？</button>
+      <button type="button" data-fill="有什么可以玩？">有什么可以玩？</button>
+      <button type="button" data-fill="默契树是什么？">默契树是什么？</button>
+    </div>
+
+    <section class="play" id="play" aria-labelledby="play-heading">
+      <h2 id="play-heading">要不玩些什么？</h2>
+      <div class="play-grid">
+        <a class="slot slot-live" href="/zhiji/">
+          <img class="thumb" src="memes/m08.jpg" alt="" onerror="this.style.display='none'">
+          <h3>测试题</h3>
+          <p class="sub">和朋友一起测默契</p>
+          <span class="cta">立即开玩</span>
+        </a>
+        <a class="slot slot-tree" href="/moqishu/">
+          <div class="icon-box" aria-hidden="true">🎄</div>
+          <h3>默契树</h3>
+          <p class="sub">挂上你的“好朋友”</p>
+          <span class="cta">去挂一颗</span>
+        </a>
+        <a class="slot slot-press" href="press.html">
+          <div class="icon-box" aria-hidden="true"><span class="press-keys"><span></span><span></span></span></div>
+          <h3>一起按</h3>
+          <p class="sub">一部手机，看谁按得齐</p>
+          <span class="cta">来按一把</span>
+        </a>
+        <a class="slot slot-flip" href="flip.html">
+          <div class="icon-box" aria-hidden="true"><span class="flip-mini"></span></div>
+          <h3>翻一翻</h3>
+          <p class="sub">十二张纸牌，配成六对</p>
+          <span class="cta">去翻一翻</span>
+        </a>
+      </div>
+      <div class="play-grid play-grid-board">
+        <a class="slot slot-werewolf" href="werewolf.html">
+          <div class="icon-box" aria-hidden="true"><span class="wolf-mini"></span></div>
+          <h3>狼人杀</h3>
+          <p class="sub">一部手机，传给下一位</p>
+          <span class="cta">来传一局</span>
+        </a>
+        <a class="slot slot-poker" href="poker.html">
+          <div class="icon-box" aria-hidden="true"><span class="poker-mini"></span></div>
+          <h3>扑克</h3>
+          <p class="sub">五张比大小，不下注</p>
+          <span class="cta">来比一把</span>
+        </a>
+        <a class="slot slot-chess" href="chess.html">
+          <div class="icon-box" aria-hidden="true"><span class="chess-mini"></span></div>
+          <h3>国际象棋</h3>
+          <p class="sub">标准规则，可两人对弈</p>
+          <span class="cta">来下一盘</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="about.html">关于我</a>
+    <div>© 2026 滅海襲</div>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>

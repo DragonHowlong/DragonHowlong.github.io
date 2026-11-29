@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一起按 · 滅海襲</title>
+  <meta name="description" content="一起按。不接入任何模型。">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body class="game-press">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">滅海襲</a>
+  </header>
+
+  <main class="game" id="app">
+    <section id="setup">
+      <p class="lead" id="setup-lead">左右各按一边。先点「准备」，看到「按」之后再按。抢跑这轮不算。共 5 轮，看平均时差。</p>
+      <div class="modes" role="group" aria-label="玩法">
+        <button type="button" class="mode-btn" id="mode-duo" aria-pressed="true">两个人</button>
+        <button type="button" class="mode-btn" id="mode-solo" aria-pressed="false">一个人</button>
+      </div>
+      <div class="center-actions">
+        <button type="button" class="btn-primary" id="btn-start">准备</button>
+      </div>
+    </section>
+
+    <section id="play" hidden>
+      <p class="round-meta" id="round-meta"></p>
+      <p class="status" id="status"></p>
+      <div class="flash" id="flash" hidden aria-hidden="true"></div>
+      <div class="pads" id="pads" hidden>
+        <button type="button" class="pad" id="pad-left" data-side="left">左边</button>
+        <button type="button" class="pad" id="pad-right" data-side="right">右边</button>
+      </div>
+      <button type="button" class="solo-hit" id="solo-hit" hidden>按下</button>
+      <ol class="scores" id="scores"></ol>
+    </section>
+
+    <section id="done" hidden>
+      <div class="result-card">
+        <h2 id="result-big"></h2>
+        <p class="comment" id="result-comment"></p>
+        <ol class="scores" id="result-scores"></ol>
+        <div class="center-actions">
+          <button type="button" class="btn-text" id="btn-again">再来一局</button>
+          <a class="btn-text" href="index.html">回首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="press.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>翻一翻 · 滅海襲</title>
+  <meta name="description" content="翻一翻。不接入任何模型。">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body class="game-flip">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">滅海襲</a>
+  </header>
+
+  <main class="game" id="app">
+    <section id="setup">
+      <p class="lead" id="setup-lead">12 张牌，6 对。翻开两张，相同就留下。会记用时，也记翻了多少次。</p>
+      <div class="modes" role="group" aria-label="玩法">
+        <button type="button" class="mode-btn" id="mode-solo" aria-pressed="true">一个人</button>
+        <button type="button" class="mode-btn" id="mode-duo" aria-pressed="false">两个人</button>
+      </div>
+      <div class="center-actions">
+        <button type="button" class="btn-primary" id="btn-start">开始翻</button>
+      </div>
+    </section>
+
+    <section id="play" hidden>
+      <p class="turn-banner" id="turn-banner"></p>
+      <div class="hud">
+        <div id="hud-left"></div>
+        <div id="hud-right"></div>
+      </div>
+      <div class="board" id="board" role="grid" aria-label="牌面"></div>
+    </section>
+
+    <section id="done" hidden>
+      <div class="result-card">
+        <h2 id="result-big"></h2>
+        <p class="comment" id="result-comment"></p>
+        <div class="center-actions">
+          <button type="button" class="btn-text" id="btn-again">再来一局</button>
+          <a class="btn-text" href="index.html">回首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="flip.js"></script>
+</body>
+</html>
