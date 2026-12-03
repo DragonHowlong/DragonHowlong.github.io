@@ -22,8 +22,8 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root,html[data-theme="cute"]{
-  --bg:#F3F1E8;
-  --bg2:#F8EDE3;
+  --bg:#F2F3EC;
+  --bg2:#EEF1EA;
   --card:#ffffff;
   --primary:#4BA3C7;
   --primary-dark:#3A8FB0;
@@ -40,7 +40,7 @@
   --radius:16px;
   --shadow:0 4px 16px rgba(75,163,199,.12);
   --header-1:#4BA3C7;
-  --header-2:#E08B62;
+  --header-2:#D88B6A;
   --header-3:#7BC9A6;
   --input-bg:#FAFDFC;
   --chip-bg:#ffffff;
@@ -159,7 +159,7 @@ header.app-header p{font-size:13px;opacity:1;margin-top:6px;line-height:1.55;pos
 .card h2{font-size:16px;margin-bottom:12px;color:var(--primary-dark);display:flex;align-items:center;justify-content:space-between;gap:8px}
 .card h2 .badge{font-size:12px;background:var(--primary-soft);color:var(--primary-dark);padding:2px 10px;border-radius:10px;font-weight:600}
 label{display:block;font-size:13px;color:var(--text-light);margin-bottom:4px;margin-top:10px}
-input[type=text],input[type=number],textarea,select{width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:12px;font-size:14px;background:var(--input-bg);color:var(--text);outline:none;transition:border .2s;font-family:inherit}
+input[type=text],input[type=number],input[type=password],textarea,select{width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:12px;font-size:14px;background:var(--input-bg);color:var(--text);outline:none;transition:border .2s;font-family:inherit}
 input:focus,textarea:focus,select:focus{border-color:var(--primary)}
 textarea{resize:vertical;min-height:64px;line-height:1.5}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 18px;border:none;border-radius:14px;font-size:15px;font-weight:600;cursor:pointer;transition:opacity .15s,transform .1s;font-family:inherit;width:100%;margin-top:8px}
@@ -200,7 +200,7 @@ textarea{resize:vertical;min-height:64px;line-height:1.5}
 .result-card{text-align:center;padding:28px 18px 22px;-webkit-touch-callout:default;user-select:none;background:linear-gradient(180deg,var(--card) 0%,var(--soft-grad-b) 140%);border:1px solid var(--border)}
 .result-card .score-num{font-size:52px;font-weight:750;color:var(--primary);line-height:1;letter-spacing:.5px}
 .result-card .score-label{font-size:14px;color:var(--text-light);margin:6px 0 16px}
-.result-card .comment{font-size:15px;line-height:1.65;margin-bottom:14px;padding:14px;background:linear-gradient(135deg,var(--soft-grad-a),var(--soft-grad-b));border-radius:14px}
+.result-card .comment{font-size:15px;line-height:1.65;margin-bottom:14px;padding:14px;background:linear-gradient(135deg,var(--soft-grad-a),var(--soft-grad-b));border-radius:14px;word-break:keep-all}
 .result-actions{display:flex;flex-direction:column;gap:0;margin-top:8px;text-align:center}
 .result-actions .btn{width:100%;margin-top:8px}
 .more-fold{margin-top:10px;border:1.5px solid var(--border);border-radius:14px;background:var(--btn-sec-bg);overflow:hidden}
@@ -4318,7 +4318,7 @@ const BANK = [
     "cat": "闺蜜"
   },
   {
-    "q": "双十一过后物流还在爆仓时我？",
+    "q": "回看双十一过后物流还在爆仓时我？",
     "options": [
       "淡定等它自己到",
       "立刻去刷预计送达",
@@ -4329,7 +4329,7 @@ const BANK = [
     "cat": "抽象日常"
   },
   {
-    "q": "双十一包裹还在路上时我？",
+    "q": "回看双十一包裹还在路上时我？",
     "options": [
       "刷新物流比追剧勤",
       "到了再开箱也不迟",
@@ -4362,7 +4362,7 @@ const BANK = [
     "cat": "精神状态"
   },
   {
-    "q": "快递柜被双十一包裹占满时我？",
+    "q": "回看快递柜被双十一包裹占满时我？",
     "options": [
       "一次清空假装很忙",
       "先取快逾期的那几个",
@@ -4450,11 +4450,11 @@ const BANK = [
     "cat": "网络冲浪"
   },
   {
-    "q": "听说汽柴油价格刚下调，我的第一反应？",
+    "q": "回看汽柴油价格下调时，我的第一反应？",
     "options": [
       "认真盘算要不要去加油",
       "先问这和我购物车有什么关系",
-      "当成双十一的延迟折扣",
+      "当成迟来的折扣",
       "转发给会开车的朋友"
     ],
     "answer": 3,
@@ -5385,23 +5385,23 @@ const BANK = [
     "cat": "抽象日常"
   },
   {
-    "q": "南方降雨仍频繁、北方新疆东北雨雪还多、有人提醒看出行路况时我？",
+    "q": "今天雨雪还在新疆内蒙古黑龙江一带、江南等地仍有降雨、有人提醒看出行路况时我？",
     "options": [
       "认真先看自己那儿今天下不下雨",
       "先把出行和路况提醒留下再划走",
       "已经决定雨雪天少往外跑",
-      "回一句12月第二天，雨雪还在接班"
+      "回一句12月第三天，雨雪还在接班"
     ],
     "answer": 0,
     "cat": "精神状态"
   },
   {
-    "q": "已经跨进12月第二天、南方暖热还在冲12月最暖纪录时我？",
+    "q": "已经跨进12月第三天、南方暖热还在冲12月最暖纪录时我？",
     "options": [
       "认真先看自己那儿会不会一起偏暖",
       "先感叹12月开头也要上演短袖预告",
       "已经决定回暖先享受，晚上还是要防寒",
-      "回一句日历已翻到2号，暖意还不肯下班"
+      "回一句日历已翻到3号，暖意还不肯下班"
     ],
     "answer": 0,
     "cat": "精神状态"
@@ -5550,7 +5550,7 @@ const BANK = [
     "cat": "抽象日常"
   },
   {
-    "q": "昨天起个税专项附加扣除开始确认时我？",
+    "q": "个税专项附加扣除已于12月1日起开始确认时我？",
     "options": [
       "认真先把入口和要确认的项目记下来",
       "先问这是不是每年12月都要再点一次",
@@ -5583,7 +5583,7 @@ const BANK = [
     "cat": "网络冲浪"
   },
   {
-    "q": "已经跨进12月第二天、南方暖热还要冲到周末、南昌福州6日或首次出现12月30℃时我？",
+    "q": "已经跨进12月第三天、南方暖热还要冲到周末、南昌福州6日或首次出现12月30℃时我？",
     "options": [
       "认真先看自己那儿会不会一起偏暖",
       "先感叹12月开头也要准备短袖和防晒",
@@ -5627,18 +5627,18 @@ const BANK = [
     "cat": "精神状态"
   },
   {
-    "q": "昨天上午力箭一号在广东阳江附近海域首次海上发射成功、一箭3星把天罡系统01组卫星送入轨道时我？",
+    "q": "回看12月1日力箭一号在广东阳江附近海域首次海上发射成功、一箭3星把天罡系统01组卫星送入轨道时我？",
     "options": [
       "认真把海上发射成功的新闻看完",
       "先感叹火箭也要下海才能把星星送上去",
       "已经在脑内给海面上的发射台画了圈浪花",
-      "回一句12月第一天的发射，火箭先出海完成作业"
+      "回一句12月开头的发射，火箭先出海完成作业"
     ],
     "answer": 0,
     "cat": "离谱假设"
   },
   {
-    "q": "大雪节气还剩五天、南方却预报周末要体验夏日30℃时我？",
+    "q": "大雪节气还剩四天、南方却预报周末要体验夏日30℃时我？",
     "options": [
       "认真先看自己那儿是短袖还是羽绒服",
       "先感叹节气叫大雪，体感却像入夏返场",
@@ -5649,12 +5649,12 @@ const BANK = [
     "cat": "精神状态"
   },
   {
-    "q": "后天起中东部将迎大范围雨雪、西北东部华北黄淮或出现雨雪转换时我？",
+    "q": "明天起中东部将迎大范围雨雪、西北东部华北黄淮或出现雨雪转换时我？",
     "options": [
       "认真先看自己那儿会不会赶上雨雪",
       "先把出行和路滑提醒留下再划走",
       "已经决定雨雪天少往外跑",
-      "回一句暖意还没散场，雨雪就在后天排班"
+      "回一句暖意还没散场，雨雪就在明天排班"
     ],
     "answer": 0,
     "cat": "精神状态"
@@ -5713,7 +5713,75 @@ const BANK = [
     ],
     "answer": 0,
     "cat": "精神状态"
+  },
+
+  {
+    "q": "明天起至8日中东部将有大范围雨雪、部分地区或现冻雨和暴雪时我？",
+    "options": [
+      "认真先看自己那儿会不会赶上雨雪",
+      "先把出行和路滑提醒留下再划走",
+      "已经决定雨雪天少往外跑",
+      "回一句暖意还没散场，雨雪明天就来排班"
+    ],
+    "answer": 0,
+    "cat": "精神状态"
+  },
+  {
+    "q": "今晨中央气象台继续发布大雾黄色预警、苏皖川渝湘赣等地局地有浓雾时我？",
+    "options": [
+      "认真先看自己那儿能见度够不够出门",
+      "先把雾里出行的提醒留下再划走",
+      "已经决定等雾散了再出门",
+      "回一句雨雪还没到，大雾先来上一班"
+    ],
+    "answer": 0,
+    "cat": "精神状态"
+  },
+  {
+    "q": "预报说南方5到6日或破12月高温纪录、6日后中东部降温6到8度、局地超过14度时我？",
+    "options": [
+      "认真先看自己那儿是先热后冷还是直接降温",
+      "先感叹暖热也要先冲纪录再急刹车",
+      "已经决定这两天先享受，降温时再添衣",
+      "回一句欲抑先扬，短袖和羽绒服都别收"
+    ],
+    "answer": 2,
+    "cat": "精神状态"
+  },
+  {
+    "q": "大雪节气还剩四天、雨雪却预报明天就到中东部时我？",
+    "options": [
+      "认真先把节气和天气预报对一下日期",
+      "先感叹节气还没到，雪却要提前探班",
+      "已经决定按出行天气准备，不跟名字较劲",
+      "回一句大雪还在路上，雨雪先来打前站"
+    ],
+    "answer": 1,
+    "cat": "精神状态"
+  },
+  {
+    "q": "刷到有关文件提出中小学生每天一节体育课时我？",
+    "options": [
+      "认真先把新闻看完再划走",
+      "先问每天一节是不是整节课都要动起来",
+      "已经决定用看热闹代替替别人排课表",
+      "回一句功课也要给出汗的时间让个座"
+    ],
+    "answer": 0,
+    "cat": "抽象日常"
+  },
+  {
+    "q": "昨天我国商业航天首个空间试验器组合体「海淀1号」发射成功时我？",
+    "options": [
+      "认真把发射成功的新闻看完",
+      "先感叹试验器也要组团出海再上班",
+      "已经在脑内给组合体画了个登机牌",
+      "回一句商业航天也要先交作业再亮相"
+    ],
+    "answer": 0,
+    "cat": "离谱假设"
   }
+
 ];
 
 /* ---------- Minimal LZ-String (compress share payloads) ---------- */
@@ -6295,7 +6363,7 @@ function pickLockedMeme(quizId){
 
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,8)}
 function escapeTitle(s){
-  return escapeHtml(s).replace(/(\d)-(\d)/g, '$1&#8209;$2').replace(/的默契测试卷/g, '的默契<wbr>测试卷');
+  return escapeHtml(s).replace(/-/g, '&#8209;').replace(/(\d+)/g, '<span style="white-space:nowrap">$1</span>').replace(/的默契测试卷/g, '的默契<wbr>测试卷');
 }
 function escapeHtml(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function clamp(n,a,b){return Math.max(a,Math.min(b,n))}
@@ -6834,7 +6902,7 @@ function viewHome(){
   <div class="view active">
     <header class="app-header">
       <h1>默契测试</h1>
-      <p>出 10 道关于你的题 · 看谁最懂你<br><span style="opacity:.96;font-size:13px;line-height:1.6;display:inline-block;margin-top:4px;word-break:keep-all">沉淀默契 · 慢慢认识彼此<br>南方冲暖破纪录·后天雨雪来，也要懂彼此</span></p>
+      <p>出 10 道关于你的题 · 看谁最懂你<br><span style="opacity:.96;font-size:13px;line-height:1.6;display:inline-block;margin-top:4px;word-break:keep-all">沉淀默契 · 慢慢认识彼此<br>明天雨雪开场·南方还在冲暖，也要懂彼此</span></p>
     </header>
     <div class="card p4-hero">
       <h2 class="p4-title">对方到底有多懂你？</h2>
@@ -6858,7 +6926,7 @@ function viewHome(){
       <div class="section-label" style="text-align:left;margin-top:0">主题皮肤 · 创建前可选</div>
       <div class="theme-picker">${themeChips}</div>
     </div>
-    <p class="footer-note">进度保存在这台手机/浏览器里<br>分享链接自带题目，好友打开即可答<br>今天已是12月第二天。今明两天新疆北部和东北部分地区有较强降雪，西南地区东部、江南、华南降雨仍频繁。后天起中东部将迎大范围雨雪，西北东部、华北、黄淮等地或出现雨雪转换。明天东北、华北、黄淮等地降温4到8度；周末北方气温或明显下降，可能创下半年来新低。南方未来三天最高气温普遍20℃以上，周末（5日至7日）多地或超25℃，局地冲上30℃，一些地方可能打破或追平12月最高气温纪录。大雪节气还剩5天，名字和体感可能对不上；下周南方或经历冷暖剧变。答完还是要看一眼温差</p>
+    <p class="footer-note">进度保存在这台手机/浏览器里<br>分享链接自带题目，好友打开即可答<br>今天已是12月第三天。今晨中央气象台继续发布大雾黄色预警，苏皖川渝湘赣等地部分地区有大雾，局地有浓雾或强浓雾。今天雨雪仍主要在新疆北部、内蒙古东部和黑龙江西部，伊犁河谷等地或有暴雪；江南等地还有降雨。明天起至8日，中东部将迎大范围雨雪，部分地区有冻雨，山西、河北北部、河南中北部等地局地或有大到暴雪。南方未来两天暖热还在冲，5日至6日多地或超25℃、局地冲上30℃，一些地方可能打破或追平12月最高气温纪录；6日后中东部将明显降温，部分地区降温10到14度。大雪节气还剩4天。出门先看雾和路，再看温差</p>
   </div>`;
 }
 
