@@ -8605,7 +8605,7 @@ function paintManageQr(){
     el.appendChild(img);
     if(meta){
       const kind=url.indexOf('?s=')>=0?'短链 ?s=':'压缩 ?q=';
-      meta.textContent=kind+' · 约 '+url.length+' 字符 · 模块 '+n+'（可长按保存）';
+      meta.textContent=(kind.indexOf('短链')>=0?'短链二维码':'邀请二维码')+' · 可长按或截图保存';
     }
   }catch(e){
     console&&console.warn&&console.warn(e);
