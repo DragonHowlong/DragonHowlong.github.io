@@ -15,3 +15,20 @@ Files in this directory used as default BGM:
 
 Legacy Halloween BGM kept for historical links only (not default):
 - undead-funeral-march.mp3 / .m4a
+
+Christmas season BGM (played only on local dates Dec 24-26; default BGM resumes from Dec 27):
+Silent Night (Lo-Fi)
+Artist: HoliznaCC0
+Album: A Lo-Fi Christmas Special
+License: CC0 1.0 Universal (Public Domain Dedication)
+Source page: https://freemusicarchive.org/music/holiznacc0/a-lo-fi-christmas-special/silent-night-lo-fi/
+(Track page states: "Silent Night ( Lo-Fi ) by HoliznaCC0 is licensed under a CC0 1.0 Universal License.")
+CC0 deed: https://creativecommons.org/publicdomain/zero/1.0/
+Checked: 2026-12-24
+
+No attribution required; credit appreciated:
+"Silent Night (Lo-Fi)" by HoliznaCC0 — Free Music Archive, CC0 1.0
+
+Files:
+- silent-night-lo-fi.mp3 (from Free Music Archive; re-encoded to 128 kbps, gain -4 dB to match default BGM loudness, trailing silence trimmed, short fade-out)
+- silent-night-lo-fi.m4a (AAC 128 kbps encode of the same audio for Safari)
