@@ -1,14 +1,7 @@
 (() => {
-  const DEFAULT_REPLY =
-    "对话还没有接入，也没有连接任何模型，所以暂时不能真正回答。你这边写下的内容只会显示在这页上。";
-  const REPLIES = {
-    "这是什么网站？":
-      "这是我的个人站点，用来放现在能玩的小东西。对话还没有接入，也不能真正回答。",
-    "有什么可以玩？":
-      "现在可以玩七样：测试题，和朋友一起测默契；默契树，挂上你的“好朋友”；一起按，一部手机看谁按得齐；翻一翻，十二张纸牌配成对；狼人杀，六到八人一部手机传看；扑克，五张比大小不下注；国际象棋，按标准规则两人对弈。测试题和默契树点卡片或顶栏就能打开，其余五样点首页卡片就能玩。",
-    "默契树是什么？":
-      "默契树是这个站点上的一个小游戏：把关于你的题挂上树，请朋友来认一认。副题是「挂上你的“好朋友”」。点卡片或顶栏就能打开。",
-  };
+  // Set this to the deployed Worker URL before publishing. Leave empty until then.
+  const CHAT_WORKER_URL = "https://dragonhowlong-chat.dragonhowlong.workers.dev/";
+  const FAIL_REPLY = "这次没有得到回答，请稍后再试。";
 
   const els = {
     body: document.body,
@@ -78,29 +71,62 @@
     els.prompt.focus();
   }
 
-  function replyFor(text) {
-    return Object.prototype.hasOwnProperty.call(REPLIES, text) ? REPLIES[text] : DEFAULT_REPLY;
+  function historyForRequest() {
+    return messages
+      .filter((m) => m.role === "user" || m.role === "assistant")
+      .map((m) => ({ role: m.role, content: m.text }));
+  }
+
+  function finishPending(text) {
+    const idx = messages.findIndex((m) => m.role === "pending");
+    if (idx >= 0) {
+      messages.splice(idx, 1, { role: "assistant", text });
+    } else {
+      messages.push({ role: "assistant", text });
+    }
+    render();
+  }
+
+  async function askWorker() {
+    if (!CHAT_WORKER_URL) {
+      finishPending("对话接口还没接上。");
+      return;
+    }
+    try {
+      const res = await fetch(CHAT_WORKER_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: historyForRequest() }),
+      });
+      let data = null;
+      try {
+        data = await res.json();
+      } catch {
+        data = null;
+      }
+      const reply = data && typeof data.reply === "string" ? data.reply.trim() : "";
+      if (!res.ok || !reply) {
+        const err = data && typeof data.error === "string" ? data.error.trim() : "";
+        finishPending(err || FAIL_REPLY);
+        return;
+      }
+      finishPending(reply);
+    } catch {
+      finishPending("对话接口暂时连不上。");
+    }
   }
 
   function sendText(text) {
     const value = String(text || "").trim();
     if (!value) return;
+    if (messages.some((m) => m.role === "pending")) return;
     messages.push({ role: "user", text: value });
     messages.push({ role: "pending", text: "" });
     els.prompt.value = "";
     resizePrompt();
     updateSend();
     render();
-
-    window.setTimeout(() => {
-      const idx = messages.findIndex((m) => m.role === "pending");
-      if (idx >= 0) {
-        messages.splice(idx, 1, { role: "assistant", text: replyFor(value) });
-      } else {
-        messages.push({ role: "assistant", text: replyFor(value) });
-      }
-      render();
-    }, 320);
+    askWorker();
   }
 
   els.prompt.addEventListener("input", () => {
